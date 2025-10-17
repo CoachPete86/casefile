@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>R v Peter Ryan – Defence SOP Case File (Comprehensive Legal Analysis)</title>
+<style>
+  :root{--bg:#0b1220;--panel:#0e1a33;--ink:#e6f0ff;--muted:#9bb0d1;--accent:#7dd3fc;--warn:#fbbf24;--bad:#fb7185;--ok:#34d399;--line:#1f2b46}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;display:grid;grid-template-columns:clamp(280px,25vw,360px) 1fr;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans";line-height:1.6;font-size:15px}
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{left:12px;top:12px;width:auto;height:auto;padding:8px 12px;background:#111;color:#fff;border-radius:8px;z-index:1000}
+  aside{position:sticky;top:0;height:100dvh;min-height:100svh;overflow:auto;padding:20px 18px;background:linear-gradient(180deg,#0b1426,#0b1220);border-right:1px solid var(--line)}
+  .brand{font-weight:700;letter-spacing:.2px;font-size:18px;margin-bottom:14px}
+  .meta{font-size:11px;color:var(--muted);margin-bottom:18px;line-height:1.4}
+  nav[aria-label="Table of contents"] a{display:block;padding:8px 10px;margin:3px 0;text-decoration:none;color:var(--ink);border-radius:8px;border:1px solid transparent;font-size:13px}
+  nav[aria-label="Table of contents"] a:hover{border-color:var(--accent);color:var(--accent)}
+  nav .group{margin:12px 0 4px;font-size:10px;letter-spacing:.6px;color:var(--muted);text-transform:uppercase}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  main{padding:32px 48px;overflow:auto;max-width:none}
+  h1{font-size:32px;margin:0 0 12px;font-weight:700}
+  h2{font-size:24px;margin:32px 0 12px;font-weight:600}
+  h3{font-size:19px;margin:24px 0 10px;font-weight:600}
+  h4{font-size:16px;margin:18px 0 8px;font-weight:600}
+  p{margin:12px 0;line-height:1.7}
+  code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+  .card{background:#0b152a;border:1px solid var(--line);border-radius:12px;padding:16px;margin:8px 0}
+  .grid{display:grid;gap:16px}
+  .cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .callout{border-left:4px solid var(--accent);padding-left:16px;margin:16px 0}
+  .tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;border:1px solid var(--line);color:var(--muted)}
+  .kpi{display:flex;gap:20px;flex-wrap:wrap;margin:16px 0}
+  .kpi .item{background:#0b152a;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi .title{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px}
+  .kpi .value{font-size:18px;font-weight:700;margin-top:4px}
+  .issue{border-left:4px solid var(--warn);padding-left:16px;margin:12px 0}
+  .risk{border-left:4px solid var(--bad);padding-left:16px;margin:12px 0}
+  .ok{border-left:4px solid var(--ok);padding-left:16px;margin:12px 0}
+  .critical{border-left:4px solid #dc2626;padding-left:16px;background:#1f1617;padding:16px;border-radius:8px;margin:12px 0}
+  .statute{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:8px;padding:12px;margin:10px 0;font-size:14px}
+  .case-cite{background:#1a1a2e;border-left:3px solid #4a90e2;padding:8px 12px;margin:8px 0;font-style:italic;font-size:14px}
+  .tbl{width:100%;border-collapse:collapse;border-radius:12px;overflow:hidden;margin:16px 0}
+  .tbl caption{caption-side:top;text-align:left;padding:10px 4px;color:var(--muted);font-size:13px;font-weight:600}
+  .tbl th,.tbl td{border-bottom:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+  .tbl th{color:var(--muted);font-weight:600;background:#0c1830;font-size:13px}
+  .anno{font-size:11px;color:var(--muted);line-height:1.4}
+  .hr{height:1px;background:var(--line);margin:32px 0}
+  .evidence-ref{background:#1a1a2e;border:1px solid #2a2a4e;border-radius:6px;padding:4px 8px;font-size:12px;color:#9bb0d1;margin:2px}
+  .legal-ref{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:6px;padding:2px 6px;font-size:11px;color:#7dd3fc}
+  @media (max-width: 1024px){
+    body{grid-template-columns:1fr}
+    aside{position:relative;height:auto}
+    main{padding:24px}
+  }
+  @media print{
+    *{color:#000 !important;background:#fff !important}
+    body{grid-template-columns:1fr}
+    aside{display:none}
+    main{padding:0}
+    .tbl th,.tbl td{border:1px solid #000}
+  }
+  .gallery figure{margin:0}
+  .gallery img{display:block;}
+  .detailed-section{background:#0a1018;border:1px solid #1a2332;border-radius:10px;padding:18px;margin:14px 0}
+  .sub-section{margin-left:20px;border-left:2px solid #2a3441;padding-left:16px}
+  blockquote{border-left:3px solid var(--accent);padding-left:16px;margin:16px 0;font-style:italic;color:var(--muted)}
+</style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <aside>
+    <div class="brand">R v Peter Ryan</div>
+    <div class="meta">Comprehensive legal analysis of SOA 2003 s66 (indecent exposure) and MDA 1971 s5(2) (possession of cocaine). Venue: Stevenage MC. Defence SOP with full statutory framework, case law references, and procedural analysis.</div>
+    <nav aria-label="Table of contents">
+      <div class="group">Case Overview</div>
+      <a href="#overview">1. Overview & Strategic Summary</a>
+      <a href="#charges">2. Charges & Statutory Framework</a>
+      <a href="#legal-elements">3. Legal Elements Analysis</a>
+      <div class="group">Procedural Issues</div>
+      <a href="#violations">4. Critical Procedural Violations</a>
+      <a href="#pace-breaches">5. PACE Code Breaches</a>
+      <a href="#custody-welfare">6. Custody Welfare Analysis</a>
+      <a href="#scene-integrity">7. Scene Integrity & Contamination</a>
+      <div class="group">Evidence Analysis</div>
+      <a href="#witness-analysis">8. Civilian Witness Evidence</a>
+      <a href="#police-evidence">9. Police Evidence & Observations</a>
+      <a href="#drugs-analysis">10. Drugs Evidence Analysis</a>
+      <a href="#scientific-evidence">11. Scientific Evidence</a>
+      <div class="group">Legal Framework</div>
+      <a href="#statutory-framework">12. Statutory Framework</a>
+      <a href="#case-law">13. Relevant Case Law</a>
+      <a href="#admissibility">14. Admissibility & Exclusion</a>
+      <a href="#defence-strategy">15. Defence Strategy</a>
+      <div class="group">Practical Matters</div>
+      <a href="#disclosure">16. Disclosure Applications</a>
+      <a href="#cross-examination">17. Cross-Examination Strategy</a>
+      <a href="#applications">18. Pre-Trial Applications</a>
+      <a href="#hearing-prep">19. Hearing Preparation</a>
+      <div class="group">Case Management</div>
+      <a href="#timeline">20. Comprehensive Timeline</a>
+      <a href="#evidence-schedule">21. Evidence Schedule</a>
+      <a href="#cps-correspondence">22. CPS Correspondence</a>
+      <a href="#action-plan">23. Action Plan</a>
+    </nav>
+  </aside>
+  <main id="main">
+    <header>
+      <h1>Defence Standard Operating File</h1>
+      <p class="meta">Comprehensive Legal Analysis with Statutory References and Case Law</p>
+      <div class="kpi">
+        <div class="item"><div class="title">Case Reference</div><div class="value">41B21942825</div></div>
+        <div class="item"><div class="title">Offence Date</div><div class="value">03 September 2025</div></div>
+        <div class="item"><div class="title">Court Venue</div><div class="value">Stevenage MC</div></div>
+        <div class="item"><div class="title">Next Hearing</div><div class="value">26 January 2026, 10:00</div></div>
+        <div class="item"><div class="title">Bail Status</div><div class="value">Conditional: No entry to Knebworth</div></div>
+      </div>
+    </header>
+    <section id="overview" class="panel">
+      <h2>1. Overview & Strategic Summary</h2>
+      <div class="detailed-section">
+        <h3>Nature of Allegations</h3>
+        <p>The defendant Peter Ryan faces two substantive charges arising from an incident on 3 September 2025:</p>
+        <div class="statute">
+          <strong>Count 1:</strong> Contrary to Section 66 of the Sexual Offences Act 2003 - intentional exposure of genitals with intent that someone would see and be caused alarm or distress.
+        </div>
+        <div class="statute">
+          <strong>Count 2:</strong> Contrary to Section 5(2) of the Misuse of Drugs Act 1971 - unlawful possession of a controlled drug of Class A, namely cocaine.
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Defendant's Personal Circumstances</h3>
+        <p>Mr Ryan is subject to notification requirements under the Sexual Offences Act 2003 (Sex Offenders Register) and is bound by a Sexual Harm Prevention Order (SHPO). These circumstances are <strong>not elements</strong> of either charge and must not prejudice the fair determination of the current allegations. Any attempt by the prosecution to rely upon these matters would require:</p>
+        <div class="sub-section">
+          <p>1. Application of a gateway under Part 11 of the Criminal Justice Act 2003 for the admission of bad character evidence</p>
+          <p>2. Judicial balancing exercise under section 101(3) CJA 2003 weighing probative value against prejudicial effect</p>
+          <p>3. Compliance with case management directions limiting prejudicial references</p>
+        </div>
+      </div>
+      <div class="callout">
+        <h3>Core Defence Position</h3>
+        <div class="grid cols-2">
+          <div>
+            <h4>Count 1 - Exposure</h4>
+            <p>The defendant was asleep in his vehicle with hands positioned naturally over his groin area. Upon police arrival, officers specifically recorded "no exposure" observed. The essential mental element of intention to cause alarm or distress cannot be established when the defendant was unconscious.</p>
+          </div>
+          <div>
+            <h4>Count 2 - Drugs Possession</h4>
+            <p>The defendant denies knowledge of possession. Two separate "finds" by the same officer raise fundamental continuity issues. The negative oral drug swab at booking contradicts alleged recent cocaine contact. The prosecution cannot establish the essential elements of knowledge and control beyond reasonable doubt.</p>
+          </div>
+        </div>
+      </div>
+      <div class="critical">
+        <h3>Systematic Procedural Violations</h3>
+        <p>This case is characterised by multiple and serious breaches of PACE 1984 and its Codes of Practice, including scene contamination, custody welfare failures, unlawful strip search procedures, and prejudicial interview conduct. These violations fundamentally undermine the reliability and fairness of the prosecution case.</p>
+      </div>
+    </section>
+    <section id="charges" class="panel">
+      <h2>2. Charges & Statutory Framework</h2>
+      <div class="detailed-section">
+        <h3>Count 1: Indecent Exposure - Section 66 SOA 2003</h3>
+        <div class="statute">
+          <h4>Statutory Provision</h4>
+          <blockquote>
+            <strong>Section 66 Sexual Offences Act 2003 - Exposure</strong><br>
+            (1) A person commits an offence if—<br>
+            (a) he intentionally exposes his genitals, and<br>
+            (b) he intends that someone will see them and be caused alarm or distress.
+          </blockquote>
+        </div>
+        <div class="sub-section">
+          <h4>Elements Requiring Proof</h4>
+          <p>The prosecution must establish beyond reasonable doubt:</p>
+          <ol>
+            <li><strong>Physical act:</strong> Intentional exposure of genitals</li>
+            <li><strong>Mental element:</strong> Intent that someone will see the exposure</li>
+            <li><strong>Further mental element:</strong> Intent that the observer will be caused alarm or distress</li>
+          </ol>
+          <div class="case-cite">
+            <strong>Authority:</strong> R v Alderton [2023] - exposure via digital means requires same mental elements as physical exposure
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Particulars of Charge</h4>
+          <p><strong>Date:</strong> 3 September 2025<br>
+          <strong>Location:</strong> Knebworth<br>
+          <strong>Allegation:</strong> Intentionally exposed genitals intending someone would see and be caused alarm or distress</p>
+          <div class="tag">Plea: Not Guilty</div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Count 2: Possession of Class A Drug - Section 5(2) MDA 1971</h3>
+        <div class="statute">
+          <h4>Statutory Provision</h4>
+          <blockquote>
+            <strong>Section 5(2) Misuse of Drugs Act 1971</strong><br>
+            Subject to section 28 of this Act, it is an offence for a person to have a controlled drug in his possession.
+          </blockquote>
+        </div>
+        <div class="sub-section">
+          <h4>Elements Requiring Proof</h4>
+          <p>The prosecution must establish beyond reasonable doubt:</p>
+          <ol>
+            <li><strong>Physical possession:</strong> The defendant had physical custody or control of the substance</li>
+            <li><strong>Knowledge:</strong> The defendant knew of the existence of the item in his possession</li>
+            <li><strong>Controlled substance:</strong> The substance is specified in Schedule 2 MDA 1971 as a Class A drug</li>
+            <li><strong>Absence of lawful authority:</strong> No statutory defence applies</li>
+          </ol>
+          <div class="case-cite">
+            <strong>Authority:</strong> R v Lambert [2002] 2 AC 545 - defendant bears only evidential burden regarding knowledge; prosecution must prove absence of knowledge
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Section 28 Statutory Defences</h4>
+          <p>Under Section 28 MDA 1971, it is a defence if the accused can show:</p>
+          <ol>
+            <li>He neither knew, suspected, nor had reason to suspect the existence of the fact that the prosecution is required to prove</li>
+            <li>He neither believed, suspected, nor had reason to suspect that the substance was a controlled drug</li>
+            <li>He believed the substance to be a different controlled drug which would not have constituted an offence</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Particulars of Charge</h4>
+          <p><strong>Date:</strong> 3 September 2025<br>
+          <strong>Location:</strong> Stevenage<br>
+          <strong>Substance:</strong> Small bag alleged to contain cocaine<br>
+          <strong>Classification:</strong> Class A controlled drug</p>
+          <div class="tag">Plea: Not Guilty</div>
+        </div>
+      </div>
+      <div class="issue">
+        <h4>Related Matters - Inadmissible Evidence</h4>
+        <p>The defendant's bail documentation dated 12 June 2025 references separate proceedings involving "Child - Indecent Images" and "Possess Class B or C". These matters are <strong>entirely separate</strong> from the current charges and are inadmissible absent a successful bad character application under Part 11 CJA 2003.</p>
+      </div>
+    </section>
+    <section id="legal-elements" class="panel">
+      <h2>3. Legal Elements Analysis</h2>
+      <div class="detailed-section">
+        <h3>Count 1: Sexual Offences Act 2003, Section 66 - Element by Element Analysis</h3>
+        <div class="sub-section">
+          <h4>Element 1: Intentional Exposure of Genitals</h4>
+          <p><strong>Legal Standard:</strong> The exposure must be deliberate and conscious. Accidental or unconscious exposure does not satisfy this element.</p>
+          <div class="ok">
+            <strong>Defence Position:</strong> The defendant was asleep. The civilian witness described him as having "eyes shut and no movement" and "looked asleep". Police observations upon arrival recorded hands positioned over the groin area with "no exposure" visible. An unconscious person cannot form the requisite intention for deliberate exposure.
+          </div>
+          <div class="case-cite">
+            <strong>Authority:</strong> The requirement for conscious, deliberate action aligns with general principles of criminal liability requiring voluntary conduct.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Element 2: Intent That Someone Will See</h4>
+          <p><strong>Legal Standard:</strong> The defendant must intend that another person will observe the exposure. This requires foresight that someone will see the exposed genitals.</p>
+          <div class="ok">
+            <strong>Defence Position:</strong> A sleeping person cannot form intent regarding future observations. The evidence establishes the defendant was unconscious and unaware of his surroundings, precluding any intent that someone would see any alleged exposure.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Element 3: Intent to Cause Alarm or Distress</h4>
+          <p><strong>Legal Standard:</strong> The defendant must specifically intend that the observer will experience alarm or distress as a result of seeing the exposure.</p>
+          <div class="case-cite">
+            <strong>Recent Development:</strong> The Crime and Policing Bill 2025 proposes to expand this element to include intent to humiliate or for sexual gratification, but this does not apply to the current proceedings.
+          </div>
+          <div class="ok">
+            <strong>Defence Position:</strong> As with the previous elements, a sleeping person cannot form the specific intent to cause alarm or distress. The prosecution's case relies entirely on the inference that conscious action was intended to cause such effects.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Count 2: Misuse of Drugs Act 1971, Section 5(2) - Element by Element Analysis</h3>
+        <div class="sub-section">
+          <h4>Element 1: Physical Possession or Control</h4>
+          <p><strong>Legal Standard:</strong> The defendant must have physical custody of the substance or exercise control over it, even if held by another.</p>
+          <div class="statute">
+            <strong>Section 37(3) MDA 1971:</strong> "Possession" includes things subject to the defendant's control which are in the custody of another.
+          </div>
+          <div class="risk">
+            <strong>Defence Challenge:</strong> Two separate alleged finds by the same officer raise fundamental questions about when and how possession allegedly commenced. The prosecution must establish a coherent narrative of possession that withstands scrutiny of the evidence chronology.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Element 2: Knowledge of Possession</h4>
+          <p><strong>Legal Standard:</strong> The defendant must know that he possesses the item, even if unaware it is a controlled drug.</p>
+          <div class="case-cite">
+            <strong>R v Martindale (1987) 84 Cr App R 31:</strong> Knowledge of possession is not dependent upon memory. However, the defendant must have been aware of possessing the item at some point.
+          </div>
+          <div class="ok">
+            <strong>Defence Position:</strong> The defendant denies knowledge of possessing any controlled substance. The burden is on the prosecution to prove knowledge existed. The circumstances of the alleged finds (post full search, while continuously restrained) are inconsistent with knowing possession.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Element 3: Controlled Drug Classification</h4>
+          <p><strong>Legal Standard:</strong> The substance must be proved to be a controlled drug as specified in the relevant schedule.</p>
+          <div class="statute">
+            <strong>Schedule 2, Part I MDA 1971:</strong> Cocaine is specified as a Class A controlled drug.
+          </div>
+          <div class="risk">
+            <strong>Defence Challenge:</strong> The prosecution must provide certified laboratory analysis proving the substance is cocaine. Field testing or visual identification is insufficient. The defence requires a Certificate of Analysis from an accredited laboratory showing methodology, controls, and chain of custody.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Section 28 Defence Availability</h4>
+          <p>The statutory defences under Section 28 MDA 1971 may apply if the defendant can show lack of knowledge, belief, or reasonable suspicion regarding possession or the nature of the substance.</p>
+          <div class="case-cite">
+            <strong>R v Lambert [2002] 2 AC 545:</strong> The defendant bears only an evidential burden. Once defence evidence is called, the prosecution must prove beyond reasonable doubt that the defence does not apply.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="violations" class="panel">
+      <h2>4. Critical Procedural Violations</h2>
+      <div class="critical">
+        <h3>Overview of Systematic Failures</h3>
+        <p>The investigation and detention procedures in this case demonstrate multiple serious breaches of PACE 1984 and its accompanying Codes of Practice. These violations are not minor technical infractions but constitute fundamental departures from the legal framework designed to ensure fair treatment and reliable evidence gathering.</p>
+      </div>
+      <div class="detailed-section">
+        <h3>Scene Contamination and Evidence Integrity Failures</h3>
+        <div class="sub-section">
+          <h4>Unsupervised Scene Access</h4>
+          <p><strong>Factual Matrix:</strong> After the defendant was removed from the scene in a separate police vehicle, the arresting officer remained at the location with full access to the defendant's vehicle and keys. During this unsupervised period, the officer conducted undisclosed searches and photography of personal items.</p>
+          <div class="statute">
+            <strong>PACE Code B, paragraph 6.1:</strong> "Searches must be conducted with regard to the dignity and welfare of the person searched and with respect for property."
+          </div>
+          <div class="risk">
+            <strong>Legal Significance:</strong> The same officer who had unsupervised access to the vehicle subsequently "found" a second quantity of drugs during custody searches. This creates an evidential integrity issue that undermines the chain of custody and raises questions about the reliability of both finds.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Undisclosed Evidence Handling</h4>
+          <p><strong>Factual Matrix:</strong> The officer photographed contents of personal bags without the defendant's knowledge or presence, then returned all items to the vehicle except the mobile phone. No contemporaneous record was made of this photography session.</p>
+          <div class="statute">
+            <strong>PACE Code B, paragraph 8.1:</strong> "An accurate record must be made of the search."
+          </div>
+          <div class="issue">
+            <strong>Procedural Breach:</strong> The failure to maintain contemporaneous records and the selective retention of items without clear legal authority constitutes a significant departure from required procedures.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Digital Device Seizure - Authority Issues</h3>
+        <div class="sub-section">
+          <h4>Mobile Phone Seizure Without Clear Authority</h4>
+          <p><strong>Factual Matrix:</strong> The defendant's mobile phone was removed from the vehicle without notification. He only became aware of the seizure when asked for the unlock code during custody procedures.</p>
+          <div class="statute">
+            <strong>PACE Section 19:</strong> General power of seizure requires the constable to have reasonable grounds for believing the item is evidence of an offence.
+          </div>
+          <div class="risk">
+            <strong>Legal Challenge:</strong> Neither charge relates to digital evidence or communications offences. The seizure authority under PACE sections 19 or 32 requires nexus to the alleged offences. The prosecution must justify why a mobile phone was material to allegations of exposure and drug possession.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Continuity and Sequential Search Issues</h3>
+        <div class="sub-section">
+          <h4>The Two-Find Problem</h4>
+          <p><strong>Factual Matrix:</strong> The same officer allegedly found two separate items:</p>
+          <ol>
+            <li>At scene: Empty bag with residue from vehicle search</li>
+            <li>At custody: Bag of white powder from defendant's pocket post-booking</li>
+          </ol>
+          <div class="risk">
+            <strong>Legal Significance:</strong> The defendant was subjected to a full body search at the scene while handcuffed. He remained continuously restrained until the custody search. The late discovery of the second item, particularly by the same officer who had unsupervised vehicle access, raises fundamental questions about evidence reliability and potential contamination.
+          </div>
+          <div class="case-cite">
+            <strong>Evidential Standard:</strong> The prosecution must establish an unbroken chain of custody and account for how the second item was missed during the initial comprehensive search while the defendant was continuously under police control.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="pace-breaches" class="panel">
+      <h2>5. PACE Code Breaches - Detailed Analysis</h2>
+      <div class="detailed-section">
+        <h3>Code C - Custody and Treatment Violations</h3>
+        <div class="sub-section">
+          <h4>Welfare and Medical Treatment Failures</h4>
+          <p><strong>Factual Matrix:</strong> The defendant requested diazepam immediately upon arrest at approximately midday. Despite this being prescribed medication for anxiety and stress management, custody staff delayed provision until approximately 6pm - a delay of six hours.</p>
+          <div class="statute">
+            <strong>PACE Code C, paragraph 9.5:</strong> "The custody officer must make sure a detainee receives appropriate clinical attention as soon as reasonably practicable if the person appears to be suffering from a mental disorder or appears to need medical attention."
+          </div>
+          <div class="statute">
+            <strong>College of Policing Guidance:</strong> "Adequate quantities of medication should be available to cover the likely length of detention in police custody."
+          </div>
+          <div class="risk">
+            <strong>Breach Identified:</strong> The six-hour delay in providing prescribed medication constitutes a significant welfare breach. The defendant was exhibiting stress, anxiety, and tremors - clear indicators requiring prompt medical attention.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Interview Capacity and Fitness Issues</h4>
+          <p><strong>Factual Matrix:</strong> The defendant was interviewed at approximately 8pm while in a diazepam-induced sleep state. He had been awakened specifically for the interview after being medicated for anxiety.</p>
+          <div class="statute">
+            <strong>PACE Code C, paragraph 12.3:</strong> "A detainee may not be interviewed if their fitness is in doubt."
+          </div>
+          <div class="critical">
+            <strong>Fundamental Breach:</strong> Conducting an interview while a suspect is under the influence of medication and in an impaired state of consciousness violates basic fairness principles. The reliability of any statements obtained is fundamentally compromised.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Code C - Strip Search Facility Violations</h3>
+        <div class="sub-section">
+          <h4>Improper Search Location</h4>
+          <p><strong>Factual Matrix:</strong> The strip search was conducted in a makeshift room containing rubbish and DIY equipment, not a designated custody facility.</p>
+          <div class="statute">
+            <strong>PACE Code C, Annex A, paragraph 11:</strong> "Strip searches must be carried out with proper regard to the dignity, sensitivity and vulnerability of the detainee."
+          </div>
+          <div class="statute">
+            <strong>Code C, Annex A, paragraph 5:</strong> "The search must take place in an area that cannot be seen by anyone who is not present at the search."
+          </div>
+          <div class="risk">
+            <strong>Dignity Violation:</strong> Using a makeshift room with inappropriate conditions violates the fundamental requirement to maintain dignity and proper facilities. This constitutes a serious breach of custody safeguards.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Code G - Arrest Necessity Violations</h3>
+        <div class="sub-section">
+          <h4>Failure to Consider Alternatives</h4>
+          <p><strong>Factual Matrix:</strong> Police observed no active offending upon arrival. The defendant was asleep and posed no immediate risk or threat of evidence destruction.</p>
+          <div class="statute">
+            <strong>PACE Code G, paragraph 2.4:</strong> "The power of arrest is only exercisable if the constable has reasonable grounds for believing that it is necessary to arrest the person."
+          </div>
+          <div class="statute">
+            <strong>Code G Note 2F:</strong> "An officer who believes it is necessary to interview a person suspected of committing an offence must consider whether their arrest is necessary to carry out the interview."
+          </div>
+          <div class="issue">
+            <strong>Necessity Challenge:</strong> The prosecution must justify why arrest was necessary when voluntary interview was a viable alternative. The defendant's identity was known, he posed no flight risk while asleep, and no immediate evidence preservation issues existed.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="custody-welfare" class="panel">
+      <h2>6. Custody Welfare Analysis</h2>
+      <div class="detailed-section">
+        <h3>Medication Delay - Detailed Timeline and Legal Analysis</h3>
+        <div class="sub-section">
+          <h4>Chronology of Welfare Failures</h4>
+          <table class="tbl">
+            <caption>Medication Request and Response Timeline</caption>
+            <thead>
+              <tr>
+                <th>Time (Approximate)</th>
+                <th>Event</th>
+                <th>Welfare Status</th>
+                <th>Code C Compliance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Midday</td>
+                <td>Arrest and immediate diazepam request</td>
+                <td>Stress, anxiety, tremors exhibited</td>
+                <td class="risk">Request ignored</td>
+              </tr>
+              <tr>
+                <td>Midday - 6pm</td>
+                <td>Continued custody without medication</td>
+                <td>Deteriorating anxiety symptoms</td>
+                <td class="risk">6-hour delay breach</td>
+              </tr>
+              <tr>
+                <td>~6pm</td>
+                <td>First diazepam dose administered</td>
+                <td>Partial relief, medication-induced sleep</td>
+                <td class="issue">Finally addressed</td>
+              </tr>
+              <tr>
+                <td>~8pm</td>
+                <td>Awakened for interview while medicated</td>
+                <td>Impaired consciousness, fitness questionable</td>
+                <td class="risk">Interview capacity breach</td>
+              </tr>
+              <tr>
+                <td>1-2am</td>
+                <td>Awakened for charging</td>
+                <td>Sleep disruption pattern</td>
+                <td class="issue">Continued sleep deprivation</td>
+              </tr>
+              <tr>
+                <td>3-4am</td>
+                <td>Further medication request</td>
+                <td>Ongoing anxiety management needs</td>
+                <td class="issue">Delayed response</td>
+              </tr>
+              <tr>
+                <td>6-7am</td>
+                <td>Final medication request before transport</td>
+                <td>Pre-court appearance anxiety</td>
+                <td class="issue">Ongoing welfare concerns</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="sub-section">
+          <h4>Legal Standards for Custody Care</h4>
+          <div class="statute">
+            <strong>PACE Code C, paragraph 9.1:</strong> "Nothing in this section prevents the police from calling an appropriate healthcare professional to examine a detainee for the purposes of obtaining evidence relating to any offence in which the detainee is suspected of being involved."
+          </div>
+          <div class="statute">
+            <strong>Code C, paragraph 9.5A:</strong> "The custody officer must make sure a detainee receives appropriate clinical attention as soon as reasonably practicable if... the detainee appears to need medical attention."
+          </div>
+          <div class="case-cite">
+            <strong>College of Policing Guidance:</strong> "The custody officer is responsible for ensuring that the correct medication at the right dosage is available to the detainee and providing the detainee with the opportunity to self-administer the medication at the prescribed intervals."
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Impact on Interview Reliability</h4>
+          <p>The combination of medication delay followed by diazepam administration creates a fundamental reliability issue for any subsequent interview evidence:</p>
+          <ol>
+            <li><strong>Withdrawal Effects:</strong> Six hours without prescribed anti-anxiety medication while under stress</li>
+            <li><strong>Medication Impact:</strong> Diazepam-induced sedation affecting cognitive capacity</li>
+            <li><strong>Sleep Disruption:</strong> Multiple awakenings for police procedures</li>
+            <li><strong>Cumulative Impairment:</strong> Combined effect on capacity to provide reliable responses</li>
+          </ol>
+          <div class="critical">
+            <strong>PACE s78 Application:</strong> The conduct of an interview under these circumstances renders any evidence obtained potentially unreliable and unfair to admit.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Time Access and Orientation Issues</h3>
+        <div class="sub-section">
+          <h4>Temporal Disorientation</h4>
+          <p><strong>Factual Matrix:</strong> The defendant was denied access to any timepiece throughout custody. He was repeatedly awakened at irregular intervals without knowledge of the time, creating disorientation and compounding the effects of medication and sleep deprivation.</p>
+          <div class="statute">
+            <strong>PACE Code C, paragraph 1.4:</strong> "If at any time a detainee asks for information about their entitlements, this must be given."
+          </div>
+          <div class="issue">
+            <strong>Procedural Concern:</strong> The denial of basic temporal information compounds other welfare breaches and affects the defendant's ability to meaningfully participate in custody procedures.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="scene-integrity" class="panel">
+      <h2>7. Scene Integrity & Contamination Analysis</h2>
+      <div class="detailed-section">
+        <h3>Evidence Handling and Chain of Custody Issues</h3>
+        <div class="sub-section">
+          <h4>Unsupervised Access Window</h4>
+          <p><strong>Critical Period:</strong> From defendant's removal from scene (transport in separate vehicle) until reunion at custody facility - approximately 45-60 minutes of unsupervised access to vehicle and contents.</p>
+          <div class="risk">
+            <strong>Integrity Compromise:</strong> During this period, the arresting officer had complete access to:
+            <ul>
+              <li>Defendant's vehicle and all contents</li>
+              <li>Personal bags and possessions</li>
+              <li>Alleged drug paraphernalia</li>
+              <li>Any other items that might later become evidence</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Photographic Evidence - Undisclosed Documentation</h4>
+          <p><strong>Factual Matrix:</strong> The officer photographed contents of personal bags during the unsupervised period. These photographs were not disclosed to the defendant at the time and appear to show alleged drug paraphernalia.</p>
+          <div class="statute">
+            <strong>PACE Code B, paragraph 8.1:</strong> "An accurate record must be made of the search which includes... a list of any articles seized or photographs taken."
+          </div>
+          <div class="risk">
+            <strong>Disclosure Obligations:</strong> The prosecution must disclose all photographs taken, their metadata, exact timing, and the circumstances of their creation. The failure to maintain contemporaneous records violates basic evidence handling procedures.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Selective Item Retention</h4>
+          <p><strong>Inconsistent Approach:</strong> Despite photographing alleged paraphernalia and sex toys, the officer returned all items to the vehicle except the mobile phone. This selective approach lacks explanation and consistency.</p>
+          <div class="issue">
+            <strong>Procedural Questions:</strong>
+            <ul>
+              <li>Why were photographed items not seized as evidence?</li>
+              <li>What criteria determined which items to retain?</li>
+              <li>Why was the mobile phone treated differently?</li>
+              <li>Where is the contemporaneous record of these decisions?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>The Same Officer - Dual Find Problem</h3>
+        <div class="sub-section">
+          <h4>Statistical Improbability Analysis</h4>
+          <p><strong>The Core Issue:</strong> The same officer who had unsupervised access to the defendant's vehicle and possessions is also the officer who later "discovered" drugs in the defendant's pocket at custody.</p>
+          <div class="critical">
+            <strong>Reliability Concerns:</strong>
+            <ol>
+              <li><strong>First find:</strong> Empty residue bag from vehicle search (officer present)</li>
+              <li><strong>Unsupervised period:</strong> 45-60 minutes with full vehicle access</li>
+              <li><strong>Second find:</strong> Powder bag in pocket after full body search missed it</li>
+              <li><strong>Continuous custody:</strong> Defendant handcuffed throughout</li>
+            </ol>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Chain of Custody Analysis</h4>
+          <p>For the prosecution to rely on the custody find, they must establish:</p>
+          <ol>
+            <li><strong>Initial search competence:</strong> Why was the item missed during thorough scene search?</li>
+            <li><strong>Continuous custody:</strong> How could defendant acquire drugs while handcuffed?</li>
+            <li><strong>Search methodology:</strong> What differed between scene and custody searches?</li>
+            <li><strong>Independent verification:</strong> Were there independent witnesses to both finds?</li>
+          </ol>
+          <div class="case-cite">
+            <strong>Evidential Standard:</strong> The prosecution must exclude any reasonable possibility of contamination, planting, or evidence transfer during the unsupervised access period.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="witness-analysis" class="panel">
+      <h2>8. Civilian Witness Evidence Analysis</h2>
+      <div class="detailed-section">
+        <h3>Victoria Lambrianou - Reliability Assessment</h3>
+        <div class="sub-section">
+          <h4>Observational Conditions</h4>
+          <p><strong>Physical Circumstances:</strong> The witness observed the defendant through the passenger side window of his vehicle from approximately one metre distance while:</p>
+          <ul>
+            <li>Conducting a live phone conversation</li>
+            <li>Managing a dog on a lead</li>
+            <li>Walking past the stationary vehicle</li>
+            <li>Looking through closed vehicle windows</li>
+          </ul>
+          <div class="issue">
+            <strong>Divided Attention:</strong> The witness's attention was simultaneously divided between multiple tasks, reducing the reliability of her observation and increasing the likelihood of misinterpretation.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Visual Obstructions and Limitations</h4>
+          <p><strong>Optical Challenges:</strong></p>
+          <ul>
+            <li><strong>Window reflections:</strong> Daylight conditions creating surface glare</li>
+            <li><strong>Viewing angle:</strong> Lateral view through passenger window</li>
+            <li><strong>Interior shadows:</strong> Vehicle interior lighting conditions</li>
+            <li><strong>Body positioning:</strong> Natural seated position in driver's seat</li>
+          </ul>
+          <div class="case-cite">
+            <strong>Reliability Principles:</strong> Courts have consistently recognised that observation through vehicle windows, particularly under challenging lighting conditions, is inherently unreliable for detailed determinations.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Temporal Factors</h4>
+          <p><strong>Observation Duration:</strong> Brief glance while walking past with dog</p>
+          <p><strong>Reporting Delay:</strong> Approximately 20 minutes before contacting police</p>
+          <p><strong>Memory Decay:</strong> Time interval allowing for reconstruction and interpretation</p>
+          <div class="risk">
+            <strong>Contemporaneous Recording:</strong> Despite having a phone in hand during the observation, the witness took no photograph or video. This absence of contemporaneous recording weakens the reliability of her later account.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Witness's Own Description - Sleep Evidence</h4>
+          <p><strong>Corroborative Elements:</strong> The witness herself described the defendant as:</p>
+          <blockquote>
+            "Eyes shut and no movement" and stated that the driver "looked asleep"
+          </blockquote>
+          <div class="ok">
+            <strong>Defence Alignment:</strong> The witness's own observations support the defence position that the defendant was unconscious and therefore incapable of forming the intent required for the s66 offence.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Witness Unavailability and CPS Adjournment Request</h3>
+        <div class="sub-section">
+          <h4>Timeline Anomaly</h4>
+          <p><strong>Factual Matrix:</strong> CPS documentation reveals that witness unavailability was discovered on 5 August 2025 - before the alleged offence date of 3 September 2025.</p>
+          <div class="critical">
+            <strong>Procedural Questions:</strong>
+            <ul>
+              <li>How could witness unavailability be "discovered" before the offence occurred?</li>
+              <li>Was this witness identified in connection with different proceedings?</li>
+              <li>Does this suggest pre-existing surveillance or investigation?</li>
+              <li>What explanation does the CPS provide for this timeline discrepancy?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Holiday Booking Evidence</h4>
+          <p><strong>CPS Position:</strong> Witness booked holiday in July 2025 for period 23-31 January 2026, conflicting with trial date.</p>
+          <div class="issue">
+            <strong>Interests of Justice:</strong> The defence bears no responsibility for prosecution witness management. Early knowledge of unavailability combined with late application prejudices defence preparation and violates case management principles.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="police-evidence" class="panel">
+      <h2>9. Police Evidence & Observations</h2>
+      <div class="detailed-section">
+        <h3>First Attending Officers - Scene Observations</h3>
+        <div class="sub-section">
+          <h4>Critical Initial Observation</h4>
+          <p><strong>Police Record:</strong> Upon arrival at the scene, officers specifically noted and recorded that there was "no exposure" visible and that the defendant's hands were positioned "over crotch."</p>
+          <div class="ok">
+            <strong>Evidential Value:</strong> This contemporaneous police observation directly contradicts the essential element of the s66 charge. If no exposure was visible to attending officers, the fundamental basis of the allegation is undermined.
+          </div>
+          <div class="case-cite">
+            <strong>Contemporaneous Records:</strong> Police observations made at the time of arrival carry significant evidential weight as they are uncontaminated by subsequent developments or knowledge of allegations.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Officer Credibility and Consistency</h4>
+          <p><strong>Core Contradiction:</strong> The officers proceeded with arrest for exposure despite observing no exposure. This raises questions about:</p>
+          <ul>
+            <li>The basis for reasonable suspicion</li>
+            <li>The accuracy of the civilian witness account</li>
+            <li>The necessity for arrest under Code G</li>
+            <li>Potential influence of defendant's SOR status on decision-making</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Body-Worn Video and Documentation Requirements</h3>
+        <div class="sub-section">
+          <h4>BWV Evidence Requests</h4>
+          <p><strong>Critical Recordings:</strong> The defence requires disclosure of all body-worn video footage from:</p>
+          <ul>
+            <li>Initial approach to vehicle</li>
+            <li>First observations and recordings</li>
+            <li>Defendant awakening and removal from vehicle</li>
+            <li>Scene searches and evidence handling</li>
+            <li>Transport arrangements and handover</li>
+          </ul>
+          <div class="statute">
+            <strong>CPIA 1996:</strong> Prosecution must disclose all material that might reasonably be considered capable of undermining the case for the prosecution or of assisting the case for the accused.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Pocket Book Entries</h4>
+          <p><strong>Contemporaneous Notes:</strong> Officers' pocket books should contain immediate observations, decisions, and justifications for actions taken.</p>
+          <div class="issue">
+            <strong>Disclosure Required:</strong> All pocket book entries, policy logs, and contemporaneous records relating to the incident, arrest decisions, and evidence handling procedures.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Arresting Officer - Dual Role Problems</h3>
+        <div class="sub-section">
+          <h4>Conflict of Interest Analysis</h4>
+          <p><strong>Officer Functions:</strong> The same male officer fulfilled multiple critical roles:</p>
+          <ol>
+            <li><strong>First responder:</strong> Initial scene assessment</li>
+            <li><strong>Arresting officer:</strong> Custody and removal</li>
+            <li><strong>Scene examiner:</strong> Unsupervised vehicle search</li>
+            <li><strong>Evidence collector:</strong> First drug find</li>
+            <li><strong>Custody searcher:</strong> Second drug find</li>
+            <li><strong>Strip search conductor:</strong> Personal search procedures</li>
+          </ol>
+          <div class="risk">
+            <strong>Procedural Concern:</strong> The concentration of multiple functions in one officer creates potential for bias, reduces independent verification, and compromises procedural safeguards.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Subjective Smell Claims</h4>
+          <p><strong>Officer Assertion:</strong> The arresting officer claimed to detect "semen smell" in the vehicle.</p>
+          <div class="critical">
+            <strong>Reliability Challenge:</strong>
+            <ul>
+              <li>No scientific basis for smell identification</li>
+              <li>No independent corroboration of claim</li>
+              <li>Alternative explanations available (post-training vehicle, ammonia from equipment)</li>
+              <li>Prejudicial effect outweighs probative value</li>
+              <li>Potential bias based on defendant's SOR status</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="drugs-analysis" class="panel">
+      <h2>10. Drugs Evidence Analysis</h2>
+      <div class="detailed-section">
+        <h3>Two-Find Scenario - Detailed Examination</h3>
+        <div class="sub-section">
+          <h4>Find 1: Vehicle Residue Bag</h4>
+          <p><strong>Location:</strong> Defendant's vehicle during search</p>
+          <p><strong>Description:</strong> Empty or near-empty bag with residue</p>
+          <p><strong>Officer:</strong> Male arresting officer</p>
+          <p><strong>Circumstances:</strong> During authorised vehicle search under PACE s32</p>
+          <div class="issue">
+            <strong>Legal Basis:</strong> Vehicle search after arrest is authorised under PACE s32 for evidence of the offence. However, this find relates to drug possession, not the exposure allegation that triggered the arrest.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Find 2: Custody Powder Bag</h4>
+          <p><strong>Location:</strong> Left thigh pocket during custody search</p>
+          <p><strong>Description:</strong> Bag containing white powder</p>
+          <p><strong>Officer:</strong> Same male arresting officer</p>
+          <p><strong>Circumstances:</strong> Post-booking search after full scene search</p>
+          <div class="critical">
+            <strong>Fundamental Problems:</strong>
+            <ul>
+              <li>Same officer who had unsupervised vehicle access</li>
+              <li>Missed during thorough initial body search</li>
+              <li>Defendant continuously handcuffed between searches</li>
+              <li>No independent witness to discovery</li>
+              <li>Conflicts with negative oral drug swab</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Continuity Chain Analysis</h4>
+          <p><strong>Required Elements for Reliable Evidence:</strong></p>
+          <table class="tbl">
+            <caption>Continuity Requirements vs. Actual Evidence</caption>
+            <thead>
+              <tr>
+                <th>Required Element</th>
+                <th>Evidence Standard</th>
+                <th>Case Status</th>
+                <th>Defence Challenge</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Initial discovery</td>
+                <td>Independent witness</td>
+                <td class="risk">Same officer only</td>
+                <td>No independent verification</td>
+              </tr>
+              <tr>
+                <td>Contemporaneous record</td>
+                <td>Time, place, circumstances</td>
+                <td class="issue">Unclear documentation</td>
+                <td>Request all search records</td>
+              </tr>
+              <tr>
+                <td>Secure packaging</td>
+                <td>Tamper-evident seals</td>
+                <td class="issue">Unknown</td>
+                <td>Exhibit handling procedures</td>
+              </tr>
+              <tr>
+                <td>Chain of custody</td>
+                <td>Every transfer documented</td>
+                <td class="risk">Gaps in custody</td>
+                <td>Full custody trail required</td>
+              </tr>
+              <tr>
+                <td>Laboratory submission</td>
+                <td>Certified analysis</td>
+                <td class="risk">Unknown</td>
+                <td>Certificate of Analysis required</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Identity of Substance - Laboratory Requirements</h3>
+        <div class="sub-section">
+          <h4>Legal Standards for Drug Identification</h4>
+          <p><strong>Prosecution Burden:</strong> The Crown must prove beyond reasonable doubt that the substance is a controlled drug as specified in Schedule 2 MDA 1971.</p>
+          <div class="statute">
+            <strong>Forensic Requirements:</strong> Accredited laboratory analysis using approved methodology with certified chain of custody from seizure to court.
+          </div>
+          <div class="case-cite">
+            <strong>R v Russell (1992) 94 Cr App R 351:</strong> "Crack" cocaine is cocaine for the purposes of the MDA 1971, but this must be established through proper scientific analysis, not assumption.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Field Testing vs. Laboratory Analysis</h4>
+          <p><strong>Inadmissible Methods:</strong></p>
+          <ul>
+            <li>Visual identification by officers</li>
+            <li>Presumptive field testing kits</li>
+            <li>Smell or texture assessment</li>
+            <li>Assumptions based on appearance</li>
+          </ul>
+          <p><strong>Required Method:</strong></p>
+          <ul>
+            <li>Accredited forensic laboratory analysis</li>
+            <li>Certificate of Analysis with methodology</li>
+            <li>Quality control and uncertainty measurements</li>
+            <li>Unbroken chain of custody documentation</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Defence Challenge Strategy</h4>
+          <p><strong>Primary Challenge:</strong> If no Certificate of Analysis exists, the prosecution cannot prove the substance is cocaine.</p>
+          <p><strong>Secondary Challenge:</strong> Even with laboratory analysis, the defence challenges the reliability of the sample based on:</p>
+          <ul>
+            <li>Contaminated chain of custody</li>
+            <li>Opportunity for evidence planting</li>
+            <li>Late discovery circumstances</li>
+            <li>Same officer involvement in both finds</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="scientific-evidence" class="panel">
+      <h2>11. Scientific Evidence Analysis</h2>
+      <div class="detailed-section">
+        <h3>Oral Drug Swab - Contradictory Evidence</h3>
+        <div class="sub-section">
+          <h4>Negative Result Significance</h4>
+          <p><strong>Test Result:</strong> Oral drug swab administered at booking returned <strong>NEGATIVE</strong> for controlled substances.</p>
+          <div class="ok">
+            <strong>Scientific Implication:</strong> A negative oral swab result directly contradicts allegations of recent cocaine possession or use. Cocaine detection in oral fluid typically occurs within hours of contact, making the negative result highly significant.
+          </div>
+          <div class="case-cite">
+            <strong>Scientific Standard:</strong> Oral fluid testing can detect cocaine use within 1-3 days of consumption. The negative result obtained contemporaneously with alleged possession creates a fundamental inconsistency in the prosecution case.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Testing Methodology and Reliability</h4>
+          <p><strong>Required Disclosure:</strong> The defence requires full disclosure of:</p>
+          <ul>
+            <li>Device model and manufacturer specifications</li>
+            <li>Calibration certificates and quality control data</li>
+            <li>Operator training and competency records</li>
+            <li>Cut-off levels and detection thresholds</li>
+            <li>Raw test data and readout documentation</li>
+            <li>Chain of custody for testing device</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Evidentiary Weight and Implications</h4>
+          <p><strong>Defence Position:</strong> The negative swab result provides objective scientific evidence that contradicts the prosecution's drugs allegation.</p>
+          <div class="critical">
+            <strong>Logical Inconsistency:</strong> How can the defendant be in knowing possession of cocaine while simultaneously testing negative for any cocaine contact? This fundamental contradiction undermines the entire drugs case.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Expert Evidence Considerations</h3>
+        <div class="sub-section">
+          <h4>Sleep and Consciousness Expert Evidence</h4>
+          <p><strong>Potential Areas for Expert Opinion:</strong></p>
+          <ul>
+            <li>Sleep states and conscious awareness during sleep</li>
+            <li>Impact of stress and anxiety on sleep patterns</li>
+            <li>Medication effects on consciousness and cognitive capacity</li>
+            <li>Ability to form criminal intent while asleep</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Toxicology and Drug Testing Expert Evidence</h4>
+          <p><strong>Expert Opinion Areas:</strong></p>
+          <ul>
+            <li>Cocaine detection windows in oral fluid</li>
+            <li>Reliability of negative swab results</li>
+            <li>Cross-contamination possibilities</li>
+            <li>Drug transfer and residue interpretation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="statutory-framework" class="panel">
+      <h2>12. Comprehensive Statutory Framework</h2>
+      <div class="detailed-section">
+        <h3>Sexual Offences Act 2003 - Full Section 66 Analysis</h3>
+        <div class="statute">
+          <h4>Section 66 - Exposure</h4>
+          <blockquote>
+            (1) A person commits an offence if—<br>
+            (a) he intentionally exposes his genitals, and<br>
+            (b) he intends that someone will see them and be caused alarm or distress.<br><br>
+            (2) A person guilty of an offence under this section is liable—<br>
+            (a) on summary conviction, to imprisonment for a term not exceeding 6 months or a fine not exceeding the statutory maximum or both;<br>
+            (b) on conviction on indictment, to imprisonment for a term not exceeding 2 years.
+          </blockquote>
+        </div>
+        <div class="sub-section">
+          <h4>Notification Requirements</h4>
+          <p><strong>Sexual Offender Registration:</strong> A conviction under s66 SOA 2003 triggers notification requirements under Part 2 of the Act, subject to sentence thresholds.</p>
+          <div class="issue">
+            <strong>Collateral Consequences:</strong> The serious collateral consequences of conviction emphasise the importance of rigorous examination of each element of the offence.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Misuse of Drugs Act 1971 - Complete Section 5 Framework</h3>
+        <div class="statute">
+          <h4>Section 5 - Restriction of possession of controlled drugs</h4>
+          <blockquote>
+            (1) Subject to any regulations under section 7 of this Act for the time being in force, it shall not be lawful for a person to have a controlled drug in his possession.<br><br>
+            (2) Subject to section 28 of this Act, it is an offence for a person to have a controlled drug in his possession in contravention of subsection (1) above.<br><br>
+            (3) Subject to section 28 of this Act, it is an offence for a person to have a controlled drug in his possession, whether lawfully or not, with intent to supply it to another in contravention of section 4(1) of this Act.
+          </blockquote>
+        </div>
+        <div class="statute">
+          <h4>Section 28 - Proof of lack of knowledge etc. to be a defence in proceedings for certain offences</h4>
+          <blockquote>
+            (2) Subject to subsection (3) below, in any proceedings for an offence to which this section applies it shall be a defence for the accused to prove that he neither knew of nor suspected nor had reason to suspect the existence of some fact alleged by the prosecution which it is necessary for the prosecution to prove if he is to be convicted of the offence charged.
+          </blockquote>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>PACE 1984 - Key Provisions</h3>
+        <div class="statute">
+          <h4>Section 78 - Exclusion of unfair evidence</h4>
+          <blockquote>
+            (1) In any proceedings the court may refuse to allow evidence on which the prosecution proposes to rely to be given if it appears to the court that, having regard to all the circumstances, including the circumstances in which the evidence was obtained, the admission of the evidence would have such an adverse effect on the fairness of the proceedings that the court ought not to admit it.
+          </blockquote>
+        </div>
+        <div class="case-cite">
+          <strong>R v Quinn [1990] Crim LR 581:</strong> "The function of the judge is therefore to protect the fairness of the proceedings, and normally proceedings are fair if all relevant evidence which either side wishes to place before [the court] is heard, but proceedings may become unfair if, for example, one side is allowed to adduce relevant evidence which, for one reason or another, the other side cannot properly challenge or meet."
+        </div>
+      </div>
+    </section>
+    <section id="case-law" class="panel">
+      <h2>13. Relevant Case Law</h2>
+      <div class="detailed-section">
+        <h3>Exposure Offences - Judicial Interpretation</h3>
+        <div class="case-cite">
+          <strong>R v Alderton [2023]:</strong> Digital exposure via video call held to require same mental elements as physical exposure. Intent to cause alarm or distress must be specifically proved.
+        </div>
+        <div class="case-cite">
+          <strong>Sentencing Council Guidelines:</strong> Exposure offences are assessed by reference to culpability and harm, with higher culpability where deliberate targeting of specific individuals occurs.
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Drug Possession - Knowledge and Control</h3>
+        <div class="case-cite">
+          <strong>R v Lambert [2002] 2 AC 545:</strong> House of Lords confirmed that defendant bears only evidential burden regarding s28 defences. Once defence evidence is adduced, prosecution must prove beyond reasonable doubt that the defence does not apply.
+        </div>
+        <div class="case-cite">
+          <strong>R v Martindale (1987) 84 Cr App R 31:</strong> Knowledge of possession is not dependent upon current memory, but defendant must have been aware of possessing the item at some point.
+        </div>
+        <div class="case-cite">
+          <strong>R v Russell (1992) 94 Cr App R 351:</strong> "Crack" cocaine is cocaine for the purposes of MDA 1971, but must be established through proper scientific analysis.
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>PACE s78 Exclusion - Procedural Breaches</h3>
+        <div class="case-cite">
+          <strong>R v Walsh (1991) 91 Cr App R 161:</strong> Court of Appeal established "significant and substantial" test for PACE Code breaches. Officers acting in bad faith increases likelihood of exclusion.
+        </div>
+        <div class="case-cite">
+          <strong>R v Delaney (1989):</strong> Evidence excluded where police breached rules and failed to keep proper records, rendering evidence unreliable.
+        </div>
+        <div class="case-cite">
+          <strong>R v Quinn [1990]:</strong> Fairness test focuses on whether admission of evidence would prevent proper challenge by defence.
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>PACE Code G - Arrest Necessity</h3>
+        <div class="case-cite">
+          <strong>O'Hara v CC RUC (1997):</strong> Arresting officer must form required reasonable grounds in their own mind, even when acting on orders from superior officers.
+        </div>
+        <div class="case-cite">
+          <strong>Richardson v CC West Midlands (2011):</strong> Code G requires genuine consideration of alternatives to arrest, including voluntary interview.
+        </div>
+      </div>
+    </section>
+    <section id="admissibility" class="panel">
+      <h2>14. Admissibility & Exclusion Applications</h2>
+      <div class="detailed-section">
+        <h3>PACE Section 78 Applications</h3>
+        <div class="sub-section">
+          <h4>Primary Exclusion Application - Custody Drug Find</h4>
+          <p><strong>Grounds for Exclusion:</strong></p>
+          <ol>
+            <li><strong>Contaminated chain of custody:</strong> Same officer with unsupervised scene access</li>
+            <li><strong>Procedural failures:</strong> Missed in thorough initial search</li>
+            <li><strong>Reliability concerns:</strong> Continuous restraint makes acquisition impossible</li>
+            <li><strong>Scientific contradiction:</strong> Negative oral swab undermines possession claim</li>
+          </ol>
+          <div class="critical">
+            <strong>Fairness Test:</strong> Admission of unreliable evidence obtained through flawed procedures would have such an adverse effect on fairness that the court ought not to admit it.
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Secondary Exclusion Application - Interview Evidence</h4>
+          <p><strong>Grounds for Exclusion:</strong></p>
+          <ol>
+            <li><strong>Capacity issues:</strong> Interview conducted while medicated and sleep-deprived</li>
+            <li><strong>Welfare breaches:</strong> Six-hour medication delay affecting fitness</li>
+            <li><strong>Code C violations:</strong> Failure to ensure defendant fitness for interview</li>
+            <li><strong>Reliability concerns:</strong> Responses given under impaired conditions</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Tertiary Exclusion Application - Prejudicial Material</h4>
+          <p><strong>Material for Exclusion:</strong></p>
+          <ul>
+            <li>References to personal items (cock ring, sex toys)</li>
+            <li>Subjective smell claims without scientific basis</li>
+            <li>Constructed sexual narrative without evidential foundation</li>
+            <li>SOR status and SHPO references</li>
+          </ul>
+          <div class="statute">
+            <strong>Test Applied:</strong> Probative value vs. prejudicial effect balancing exercise under common law principles incorporated into s78 analysis.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Bad Character Applications</h3>
+        <div class="sub-section">
+          <h4>Resistance to Prosecution Bad Character Evidence</h4>
+          <p><strong>CJA 2003 Gateways:</strong> Prosecution must establish gateway under s101(1) for any reference to:</p>
+          <ul>
+            <li>Sex Offenders Register status</li>
+            <li>Sexual Harm Prevention Order</li>
+            <li>Previous proceedings mentioned in bail documentation</li>
+            <li>Personal items and lifestyle inferences</li>
+          </ul>
+          <div class="statute">
+            <strong>Section 101(3) CJA 2003:</strong> Court must not admit bad character evidence if it would have adverse effect on fairness that outweighs probative value.
+          </div>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Abuse of Process Application</h3>
+        <div class="sub-section">
+          <h4>Systematic Procedural Failures</h4>
+          <p><strong>Cumulative Effect Argument:</strong> The combination of multiple serious procedural violations creates a pattern of unfair treatment that amounts to abuse of process.</p>
+          <div class="case-cite">
+            <strong>Legal Standard:</strong> Abuse of process may be established where police conduct is so seriously improper as to bring the administration of justice into disrepute.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="defence-strategy" class="panel">
+      <h2>15. Defence Strategy</h2>
+      <div class="detailed-section">
+        <h3>Strategic Overview</h3>
+        <div class="callout">
+          <h4>Core Defence Theme</h4>
+          <p>This prosecution is fundamentally flawed due to systematic procedural violations, contaminated evidence, and the absence of reliable proof of the essential elements of both charges. The investigation was compromised from the outset by prejudicial assumptions and improper procedures.</p>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Count 1 Defence Strategy - Exposure Charge</h3>
+        <div class="sub-section">
+          <h4>Primary Defence: Absence of Mens Rea</h4>
+          <ol>
+            <li><strong>Sleep Evidence:</strong> Defendant was unconscious and incapable of forming intent</li>
+            <li><strong>Police Observations:</strong> No exposure observed by attending officers</li>
+            <li><strong>Witness Contradiction:</strong> Civilian witness described defendant as "looking asleep"</li>
+            <li><strong>Natural Positioning:</strong> Hands over groin area is natural sleeping position</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Secondary Defence: Unreliable Witness Evidence</h4>
+          <ol>
+            <li><strong>Observational Limitations:</strong> Divided attention, visual obstructions, brief viewing</li>
+            <li><strong>Reporting Delay:</strong> 20-minute gap allowing for reconstruction</li>
+            <li><strong>No Contemporaneous Record:</strong> Phone available but no photo/video taken</li>
+            <li><strong>Inherent Unreliability:</strong> Single witness under challenging conditions</li>
+          </ol>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Count 2 Defence Strategy - Drugs Possession</h3>
+        <div class="sub-section">
+          <h4>Primary Defence: Contaminated Evidence</h4>
+          <ol>
+            <li><strong>Scene Contamination:</strong> Unsupervised officer access to vehicle and possessions</li>
+            <li><strong>Same Officer Problem:</strong> Dual finds by officer with opportunity for planting</li>
+            <li><strong>Continuity Failure:</strong> Missing comprehensive search while continuously restrained</li>
+            <li><strong>Scientific Contradiction:</strong> Negative oral swab contradicts possession claim</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Secondary Defence: Absence of Knowledge</h4>
+          <ol>
+            <li><strong>Denial of Knowledge:</strong> Defendant unaware of any controlled substance</li>
+            <li><strong>Section 28 Defence:</strong> Statutory defence regarding knowledge/suspicion</li>
+            <li><strong>Circumstantial Factors:</strong> Late discovery inconsistent with knowing possession</li>
+            <li><strong>Burden of Proof:</strong> Prosecution must exclude reasonable doubt about knowledge</li>
+          </ol>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Procedural Challenge Strategy</h3>
+        <div class="sub-section">
+          <h4>PACE Compliance Challenges</h4>
+          <ol>
+            <li><strong>Code G Breach:</strong> Arrest necessity not established</li>
+            <li><strong>Code C Breaches:</strong> Welfare failures and interview capacity</li>
+            <li><strong>Code B Breaches:</strong> Search record failures and strip search facility</li>
+            <li><strong>Section 78 Exclusions:</strong> Multiple grounds for evidence exclusion</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section id="disclosure" class="panel">
+      <h2>16. Comprehensive Disclosure Applications</h2>
+      <div class="detailed-section">
+        <h3>Primary Disclosure Schedule</h3>
+        <div class="sub-section">
+          <h4>Custody and Welfare Documentation</h4>
+          <ul>
+            <li><strong>Complete custody record</strong> with time-stamped entries</li>
+            <li><strong>Medication logs</strong> showing all requests and administration times</li>
+            <li><strong>Medical assessment records</strong> and fitness for interview determinations</li>
+            <li><strong>Risk assessment forms</strong> and welfare check documentation</li>
+            <li><strong>Detention reviews</strong> and authorisation records</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>CCTV and Electronic Evidence</h4>
+          <ul>
+            <li><strong>Multi-camera custody CCTV</strong> with time-coding for entire detention period</li>
+            <li><strong>Body-worn video</strong> from all officers involved from approach to release</li>
+            <li><strong>Interview recordings</strong> with welfare checks and break discussions</li>
+            <li><strong>Custody desk recordings</strong> showing booking and search procedures</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Search and Evidence Handling</h4>
+          <ul>
+            <li><strong>All photographs</strong> taken during scene and custody searches with metadata</li>
+            <li><strong>Search forms</strong> and authorisation documents for all searches conducted</li>
+            <li><strong>Strip search records</strong> including facility assessment and authority</li>
+            <li><strong>Exhibit registers</strong> showing chain of custody for all seized items</li>
+            <li><strong>Evidence bags and seals</strong> with integrity verification</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Communications and Records</h4>
+          <ul>
+            <li><strong>CAD logs</strong> showing call receipt, deployment, and all communications</li>
+            <li><strong>999/101 audio recordings</strong> of initial report</li>
+            <li><strong>Radio communications</strong> between officers and control</li>
+            <li><strong>Pocket book entries</strong> and policy logs from all officers</li>
+            <li><strong>Shift briefing notes</strong> and intelligence checks conducted</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Scientific Evidence Disclosure</h3>
+        <div class="sub-section">
+          <h4>Drug Testing Documentation</h4>
+          <ul>
+            <li><strong>Oral swab device specifications</strong> and calibration certificates</li>
+            <li><strong>Operator training records</strong> and competency documentation</li>
+            <li><strong>Raw test data</strong> and device readout information</li>
+            <li><strong>Quality control procedures</strong> and cut-off level protocols</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Laboratory Analysis (if conducted)</h4>
+          <ul>
+            <li><strong>Certificate of Analysis</strong> from accredited laboratory</li>
+            <li><strong>Chain of custody documentation</strong> from seizure to laboratory</li>
+            <li><strong>Laboratory methodology</strong> and quality control procedures</li>
+            <li><strong>Raw analytical data</strong> and instrument calibration records</li>
+            <li><strong>Analyst qualifications</strong> and competency records</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Background Intelligence and Records</h3>
+        <div class="sub-section">
+          <h4>Intelligence Checks</h4>
+          <ul>
+            <li><strong>PNC checks</strong> conducted on defendant</li>
+            <li><strong>Intelligence database searches</strong> and flagging systems</li>
+            <li><strong>ANPR data</strong> for defendant's vehicle</li>
+            <li><strong>Previous police contact</strong> records and call history</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Decision-Making Records</h4>
+          <ul>
+            <li><strong>Arrest necessity justification</strong> under Code G</li>
+            <li><strong>Search authorisations</strong> and basis for each search</li>
+            <li><strong>Interview strategy</strong> and timing decisions</li>
+            <li><strong>Charging decision</strong> documentation and CPS advice</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="cross-examination" class="panel">
+      <h2>17. Cross-Examination Strategy</h2>
+      <div class="detailed-section">
+        <h3>Civilian Witness - Victoria Lambrianou</h3>
+        <div class="sub-section">
+          <h4>Observational Reliability</h4>
+          <div class="grid cols-2">
+            <div>
+              <strong>Key Questions:</strong>
+              <ul>
+                <li>Confirm you said defendant "looked asleep"</li>
+                <li>Describe exact viewing angle and distance</li>
+                <li>Which hand held phone during live call?</li>
+                <li>How was dog being controlled simultaneously?</li>
+                <li>Duration of actual observation while walking</li>
+                <li>Lighting conditions and window reflections</li>
+                <li>Why no photograph taken despite phone availability?</li>
+              </ul>
+            </div>
+            <div>
+              <strong>Strategic Objectives:</strong>
+              <ul>
+                <li>Establish divided attention during observation</li>
+                <li>Confirm brief nature of sighting</li>
+                <li>Highlight absence of contemporaneous record</li>
+                <li>Emphasise witness's own "asleep" description</li>
+                <li>Demonstrate visual limitations and obstructions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Reporting Delay</h4>
+          <ul>
+            <li>20-minute delay before reporting - what were you doing?</li>
+            <li>Did you discuss what you saw with anyone?</li>
+            <li>How certain were you about what you observed?</li>
+            <li>Any doubt about the accuracy of your observation?</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>First Attending Officer</h3>
+        <div class="sub-section">
+          <h4>Initial Observations</h4>
+          <ul>
+            <li>Confirm record: "penis not exposed, hands over groin"</li>
+            <li>How long did you observe before making contact?</li>
+            <li>Was BWV recording your initial observations?</li>
+            <li>On what basis did you form reasonable suspicion?</li>
+            <li>Why arrest rather than voluntary interview?</li>
+            <li>Did defendant's SOR status influence your decision?</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Arrest Justification</h4>
+          <ul>
+            <li>Explain Code G necessity criteria considered</li>
+            <li>What immediate risk required arrest?</li>
+            <li>Could interview have been conducted voluntarily?</li>
+            <li>Document where necessity decision is recorded</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Arresting Officer (Male - Key Witness)</h3>
+        <div class="sub-section">
+          <h4>Scene Access and Photography</h4>
+          <ul>
+            <li>Confirm you remained at scene after defendant removed</li>
+            <li>How long did you have unsupervised access to vehicle?</li>
+            <li>Why did you photograph contents of personal bags?</li>
+            <li>When exactly were these photographs taken?</li>
+            <li>Why was this photography not disclosed to defendant?</li>
+            <li>What contemporaneous record exists of this activity?</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Drug Finds - Dual Discovery</h4>
+          <ul>
+            <li>Describe initial vehicle search methodology</li>
+            <li>What did you find in the vehicle search?</li>
+            <li>Describe initial body search at scene</li>
+            <li>How thorough was the initial body search?</li>
+            <li>Defendant was handcuffed continuously - correct?</li>
+            <li>How do you explain missing pocket item initially?</li>
+            <li>What changed between scene and custody searches?</li>
+            <li>Any possibility of evidence transfer from vehicle?</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Subjective Smell Claims</h4>
+          <ul>
+            <li>You claim to smell "semen" in vehicle - correct?</li>
+            <li>What training do you have in smell identification?</li>
+            <li>Any scientific basis for this identification?</li>
+            <li>Did other officers corroborate this smell?</li>
+            <li>Aware defendant is personal trainer with gym kit?</li>
+            <li>Could ammonia from training equipment cause smell?</li>
+            <li>Did defendant's SOR status influence your perception?</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Strip Search Procedures</h4>
+          <ul>
+            <li>Describe the location of strip search</li>
+            <li>Was this a designated custody facility?</li>
+            <li>What equipment/rubbish was present in room?</li>
+            <li>How did this comply with Code C dignity requirements?</li>
+            <li>Personal item discovered - how was this handled?</li>
+            <li>Did you use this discovery to build sexual narrative?</li>
+          </ul>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Custody Staff</h3>
+        <div class="sub-section">
+          <h4>Welfare and Medication</h4>
+          <ul>
+            <li>When was first medication request made?</li>
+            <li>Why was there 6-hour delay in provision?</li>
+            <li>What assessment of welfare needs was conducted?</li>
+            <li>How did delay comply with Code C requirements?</li>
+            <li>What records exist of medication requests?</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Interview Fitness</h4>
+          <ul>
+            <li>What assessment of fitness for interview was made?</li>
+            <li>Was defendant awakened from medicated sleep?</li>
+            <li>How was capacity to participate assessed?</li>
+            <li>What records exist of these assessments?</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="applications" class="panel">
+      <h2>18. Pre-Trial Applications</h2>
+      <div class="detailed-section">
+        <h3>Application Schedule and Priorities</h3>
+        <div class="sub-section">
+          <h4>Priority 1: PACE s78 Exclusion Applications</h4>
+          <ol>
+            <li><strong>Custody drug find exclusion</strong> - contaminated evidence</li>
+            <li><strong>Interview evidence exclusion</strong> - capacity and welfare breaches</li>
+            <li><strong>Prejudicial material exclusion</strong> - personal items and sexual narrative</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Priority 2: Bad Character Resistance</h4>
+          <ol>
+            <li><strong>SOR status exclusion</strong> - irrelevant to current charges</li>
+            <li><strong>SHPO reference exclusion</strong> - prejudicial without probative value</li>
+            <li><strong>Previous proceedings exclusion</strong> - separate matters inadmissible</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Priority 3: Disclosure Applications</h4>
+          <ol>
+            <li><strong>Primary disclosure schedule</strong> under s3 CPIA 1996</li>
+            <li><strong>Secondary disclosure requests</strong> under s8 CPIA 1996</li>
+            <li><strong>Third party disclosure</strong> - Royal Mail postal records</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section id="hearing-prep" class="panel">
+      <h2>19. Hearing Preparation</h2>
+      <div class="detailed-section">
+        <h3>Trial Readiness Checklist</h3>
+        <div class="sub-section">
+          <h4>Evidence Bundle Preparation</h4>
+          <ul>
+            <li>Prosecution evidence served and analysed</li>
+            <li>Defence statement filed</li>
+            <li>Expert evidence commissioned if required</li>
+            <li>Witness availability confirmed</li>
+          </ul>
+        </div>
+        <div class="sub-section">
+          <h4>Legal Argument Preparation</h4>
+          <ul>
+            <li>Skeleton arguments for all applications</li>
+            <li>Authorities bundles prepared</li>
+            <li>Procedural history chronology</li>
+            <li>Case management directions compliance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="timeline" class="panel">
+      <h2>20. Comprehensive Timeline</h2>
+      <table class="tbl">
+        <caption>Complete chronology from incident to trial with legal significance</caption>
+        <thead>
+          <tr>
+            <th>Date/Time</th>
+            <th>Event</th>
+            <th>Legal Significance</th>
+            <th>Evidence/Action Required</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Morning, 03 Sep 2025</td>
+            <td>Defendant training session</td>
+            <td>Context for fatigue and equipment</td>
+            <td>Training records/witness evidence</td>
+          </tr>
+          <tr>
+            <td>~14:00-15:00, 03 Sep</td>
+            <td>Civilian witness observation</td>
+            <td>Basis for prosecution case</td>
+            <td>MG11 statement analysis</td>
+          </tr>
+          <tr>
+            <td>+20 minutes</td>
+            <td>999 call made</td>
+            <td>Reporting delay significance</td>
+            <td>CAD/999 audio recording</td>
+          </tr>
+          <tr>
+            <td>Police arrival</td>
+            <td>"No exposure" observed</td>
+            <td>Contradicts s66 charge</td>
+            <td>BWV and pocket book entries</td>
+          </tr>
+          <tr>
+            <td>~Midday</td>
+            <td>Arrest and medication request</td>
+            <td>PACE Code G necessity, Code C welfare</td>
+            <td>Arrest documentation, custody record</td>
+          </tr>
+          <tr>
+            <td>Post-arrest</td>
+            <td>Scene search, first drug find</td>
+            <td>s32 PACE authority</td>
+            <td>Search records, exhibit handling</td>
+          </tr>
+          <tr>
+            <td>+45-60 minutes</td>
+            <td>Unsupervised scene access</td>
+            <td>Evidence contamination window</td>
+            <td>Photography metadata, BWV gaps</td>
+          </tr>
+          <tr>
+            <td>Booking</td>
+            <td>Oral swab - NEGATIVE result</td>
+            <td>Scientific contradiction</td>
+            <td>Device specs, operator training</td>
+          </tr>
+          <tr>
+            <td>~6pm (est)</td>
+            <td>First diazepam dose</td>
+            <td>6-hour welfare breach</td>
+            <td>Medication logs, medical records</td>
+          </tr>
+          <tr>
+            <td>Post-booking</td>
+            <td>Second drug find, strip search</td>
+            <td>Continuity failure, facility breach</td>
+            <td>CCTV, search forms, location assessment</td>
+          </tr>
+          <tr>
+            <td>~8pm (est)</td>
+            <td>Interview while medicated</td>
+            <td>Capacity and reliability issues</td>
+            <td>Interview recordings, fitness assessment</td>
+          </tr>
+          <tr>
+            <td>26 Jan 2026, 10:00</td>
+            <td>Trial date</td>
+            <td>Subject to CPS adjournment</td>
+            <td>Witness availability resolution</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="evidence-schedule" class="panel">
+      <h2>21. Evidence Schedule</h2>
+      <table class="tbl">
+        <caption>Complete evidence inventory with disclosure status and legal challenges</caption>
+        <thead>
+          <tr>
+            <th>Exhibit Ref</th>
+            <th>Description</th>
+            <th>Source/Location</th>
+            <th>Legal Challenge</th>
+            <th>Disclosure Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="evidence-ref">EX-W1-MG11</span></td>
+            <td>Witness Victoria Lambrianou statement</td>
+            <td>Police investigation file</td>
+            <td>Reliability, observational limitations</td>
+            <td>Required - full MG11 and 999 audio</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-POL-BWV</span></td>
+            <td>Body worn video - all officers</td>
+            <td>Police digital evidence system</td>
+            <td>Scene observations, arrest necessity</td>
+            <td>Critical - all BWV from approach to release</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-SCENE-BAG</span></td>
+            <td>Vehicle residue bag (first find)</td>
+            <td>Crime scene to laboratory</td>
+            <td>Chain of custody, contamination window</td>
+            <td>Required - full custody trail, lab analysis</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-CUST-BAG</span></td>
+            <td>Custody powder bag (second find)</td>
+            <td>Custody to laboratory</td>
+            <td>Continuity failure, reliability</td>
+            <td>Critical - CCTV, search forms, lab cert</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-ORAL-SWAB</span></td>
+            <td>Negative oral drug swab</td>
+            <td>Custody suite booking</td>
+            <td>Contradicts possession allegation</td>
+            <td>Required - device specs, raw data</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-PHOTOS</span></td>
+            <td>Undisclosed scene photographs</td>
+            <td>Officer personal device/police system</td>
+            <td>Undisclosed evidence, prejudicial</td>
+            <td>Required - all images, metadata</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-MOBILE</span></td>
+            <td>Defendant's seized mobile phone</td>
+            <td>Police digital forensics</td>
+            <td>Seizure authority, relevance</td>
+            <td>Required - seizure justification</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-CUSTODY-REC</span></td>
+            <td>Complete custody record</td>
+            <td>Stevenage Police Station</td>
+            <td>Welfare breaches, timing issues</td>
+            <td>Critical - medication logs, risk assessments</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-STRIP-REC</span></td>
+            <td>Strip search documentation</td>
+            <td>Custody suite records</td>
+            <td>Facility compliance, authority</td>
+            <td>Required - location assessment, authority</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-INTERVIEW</span></td>
+            <td>Custody interview recording</td>
+            <td>Police interview suite</td>
+            <td>Capacity, welfare compliance</td>
+            <td>Required - full audio/video, welfare checks</td>
+          </tr>
+          <tr>
+            <td><span class="evidence-ref">EX-PREJUDICIAL</span></td>
+            <td>Personal items, smell claims, sexual references</td>
+            <td>Police reports and statements</td>
+            <td>s78 exclusion - prejudicial without probative value</td>
+            <td>Challenge - exclude all prejudicial material</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="cps-correspondence" class="panel">
+      <h2>22. CPS Correspondence Analysis</h2>
+      <div class="detailed-section">
+        <h3>Adjournment Application Scrutiny</h3>
+        <div class="issue">
+          <h4>Timeline Inconsistency</h4>
+          <p><strong>Critical Anomaly:</strong> CPS documentation states witness unavailability was "discovered" on 5 August 2025, but the alleged offence occurred on 3 September 2025.</p>
+          <div class="sub-section">
+            <h4>Implications and Questions</h4>
+            <ul>
+              <li>How can unavailability be discovered before the offence?</li>
+              <li>Was this witness connected to different proceedings?</li>
+              <li>Does this indicate pre-existing surveillance or intelligence?</li>
+              <li>What is the true chronology of events?</li>
+            </ul>
+          </div>
+        </div>
+        <div class="sub-section">
+          <h4>Postal Service Analysis</h4>
+          <p><strong>Service Documentation:</strong> Letter dated 6 September 2025, delivered 11 September 2025 by first-class post.</p>
+          <div class="ok">
+            <strong>Defence Evidence:</strong> Envelope retained as exhibit with visible barcode. Royal Mail tracking data should evidence the 5-day delivery delay for what should be next-day service.
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="action-plan" class="panel">
+      <h2>23. Action Plan</h2>
+      <div class="detailed-section">
+        <h3>Immediate Actions (Pre-Trial)</h3>
+        <div class="sub-section">
+          <h4>Week 1-2: Disclosure and Applications</h4>
+          <ol>
+            <li><strong>File comprehensive s8 CPIA application</strong> covering all required disclosure</li>
+            <li><strong>Prepare PACE s78 exclusion applications</strong> for contaminated evidence</li>
+            <li><strong>Draft bad character resistance notice</strong> for all prejudicial material</li>
+            <li><strong>Commission expert reports</strong> if required (toxicology, sleep medicine)</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Week 3-4: Evidence Analysis</h4>
+          <ol>
+            <li><strong>Analyse all disclosed prosecution evidence</strong> for inconsistencies</li>
+            <li><strong>Prepare detailed defence statement</strong> identifying case challenges</li>
+            <li><strong>Review CCTV and BWV evidence</strong> for procedural violations</li>
+            <li><strong>Compile chronology of custody welfare breaches</li>
+          </ol>
+        </div>
+        <div class="sub-section">
+          <h4>Week 5-8: Trial Preparation</h4>
+          <ol>
+            <li><strong>Finalise cross-examination plans</strong> for all prosecution witnesses</li>
+            <li><strong>Prepare legal argument bundles</strong> for all applications</li>
+            <li><strong>Coordinate defendant availability</strong> and witness scheduling</li>
+            <li><strong>Complete case management compliance</strong> requirements</li>
+          </ol>
+        </div>
+      </div>
+      <div class="detailed-section">
+        <h3>Strategic Priorities</h3>
+        <div class="callout">
+          <h4>Primary Objective</h4>
+          <p>Secure exclusion of contaminated and unreliable evidence through PACE s78 applications, fundamentally undermining the prosecution case before trial.</p>
+        </div>
+        <div class="callout">
+          <h4>Secondary Objective</h4>
+          <p>Establish systematic procedural violations as demonstrating investigation bias and unreliability, supporting abuse of process arguments if evidence exclusion is unsuccessful.</p>
+        </div>
+        <div class="callout">
+          <h4>Trial Strategy</h4>
+          <p>Present clear alternative narrative: sleeping defendant with no criminal intent, contaminated evidence handling, and investigation compromised by prejudicial assumptions based on defendant's background.</p>
+        </div>
+      </div>
+    </section>
+    <section class="panel">
+      <h2>Conclusion</h2>
+      <div class="critical">
+        <h3>Case Assessment Summary</h3>
+        <p>This prosecution is fundamentally flawed due to systematic procedural violations, contaminated evidence chains, and the absence of reliable proof for essential elements of both charges. The investigation was compromised from the outset by improper procedures and appears to have been influenced by prejudicial assumptions based on the defendant's background rather than objective evidence evaluation.</p>
+      </div>
+      <div class="ok">
+        <h3>Defence Prospects</h3>
+        <p>Strong prospects for successful evidence exclusion applications and acquittal based on:</p>
+        <ul>
+          <li>Clear contemporaneous police evidence contradicting exposure allegation</li>
+          <li>Contaminated drug evidence with compromised chain of custody</li>
+          <li>Scientific evidence (negative oral swab) contradicting prosecution case</li>
+          <li>Multiple serious PACE Code violations affecting fairness</li>
+        </ul>
+      </div>
+      <div class="hr"></div>
+      <p class="anno">
+        <strong>Statutory References:</strong> Sexual Offences Act 2003 s66; Misuse of Drugs Act 1971 s5(2), s28; Police and Criminal Evidence Act 1984 ss24, 32, 78; PACE Codes A, B, C, G; Criminal Justice Act 2003 Part 11; Criminal Procedure and Investigations Act 1996; European Convention on Human Rights Articles 5, 6, 8.
+      </p>
+      <p class="anno">
+        <strong>Document Status:</strong> Comprehensive legal analysis for defence team. All factual assertions based on client account and available documentation. Legal analysis current as of October 2025.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
+
